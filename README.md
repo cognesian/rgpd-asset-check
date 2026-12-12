@@ -1,5 +1,7 @@
 # rgpd-asset-check
 
+[![AllMCPs Verified](https://allmcps.com/api/badge/rgpd-asset-check)](https://allmcps.com/mcp/rgpd-asset-check?verify=0bd055a6-c7ce-481b-98a2-2e0878def032)
+
 **English** · [Español](README.es.md)
 
 > **Demo with test payments.** Payment for `full_report` uses the **Polar sandbox** (test environment): no real
