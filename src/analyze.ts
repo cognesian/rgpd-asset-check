@@ -192,7 +192,7 @@ export function previewText(a: PageAnalysis): string {
   return (
     `Found ${countPhrase(onLoad, 'external domain', 'external domains')} that receive the visitor's IP when ${new URL(a.finalUrl).hostname} loads` +
     (conditional > 0 ? ` (${conditional} more under certain conditions)` : '') +
-    '. The full report identifies the provider behind each one, its indicative GDPR risk and how to self-host or fix it.'
+    '. The full report gives the provider and indicative GDPR risk of each one in the catalog, and how to self-host or fix it.'
   )
 }
 

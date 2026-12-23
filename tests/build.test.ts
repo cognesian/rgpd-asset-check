@@ -50,11 +50,13 @@ describe('rgpd-asset-check · build', () => {
     const pkg = JSON.parse(read('package.json'))
     const sj = JSON.parse(read('server.json'))
     expect(pkg.name).toBe('rgpd-asset-check')
-    expect(pkg.version).toBe('0.3.0')
+    expect(pkg.version).toBe('0.4.0')
     expect(sj.name).toBe('io.github.cognesian/rgpd-asset-check')
     expect(pkg.mcpName).toBe(sj.name)
     expect(sj.repository).toEqual({ url: 'https://github.com/cognesian/rgpd-asset-check', source: 'github' })
     expect(read('server.js')).toContain('sandbox-api.polar.sh/v1/checkout-links/')
+    // `value` de full_report: viaja en el servidor y sale en PAYMENT_REQUIRED.
+    expect(read('server.js')).toContain('For each domain in the catalog, it names the provider and an indicative risk')
   })
 
   it('descripción de una frase, con la marca de demo, que cabe en el registro oficial (máx. 100)', () => {

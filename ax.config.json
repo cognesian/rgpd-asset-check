@@ -1,6 +1,6 @@
 {
   "name": "rgpd-asset-check",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "GDPR check of which third-party domains get your website visitors' IP (demo, test payments only).",
   "mcpName": "io.github.cognesian/rgpd-asset-check",
   "title": "RGPD Asset Check",

@@ -37,11 +37,15 @@ export default [
   defineTool({
     name: 'full_report',
     tier: 'paid',
+    // Por qué vale la pena: sale junto al precio en PAYMENT_REQUIRED, como afirmación del vendedor (máx. 200).
+    value:
+      'For each domain in the catalog, it names the provider and an indicative risk, and it explains how to ' +
+      'self-host or fix each type of resource, so you do not have to research them one by one.',
     description:
       'Paid GDPR / RGPD report for a web page: for every external domain that receives the visitor\'s IP, the ' +
-      'provider behind it, the resource type, an indicative risk level (high / medium / low, or unclassified when ' +
-      'unknown) and how to self-host or fix it. Use it after quick_scan when the user wants the full analysis or ' +
-      'the remediation steps.',
+      'provider behind it (if it is in the catalog), the resource type, an indicative risk level (high / medium / ' +
+      'low, or unclassified when unknown) and how to self-host or fix it. Use it after quick_scan when the user ' +
+      'wants the full analysis or the remediation steps.',
     input,
     problems: [
       'How do I fix or self-host the external resources that expose my visitors\' IP addresses?',
